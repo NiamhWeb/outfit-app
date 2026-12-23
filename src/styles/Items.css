@@ -1,0 +1,108 @@
+.itemsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.itemPhoto {
+    width: 100%;
+    aspect-ratio: 3 /4 ;
+    margin-top: 1rem;
+}
+
+.itemBar {
+    display: flex;
+    align-items: center;
+}
+
+.iconBtn {
+    display: inline-flex;
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    padding: 0.25em;
+    margin-right: 0.25rem;
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    min-width: 0;
+    flex: 1;
+}
+
+.washBtn {
+    margin-bottom: 1rem;
+}
+
+.outfitItem {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.chips {
+    display: flex;
+    overflow-x: auto;
+    margin-bottom: 0.5rem;
+}
+
+.chip {
+    flex: none;
+    margin-right: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+}
+
+.chip.active {
+    border-color: var(--accent);
+    background: var(--accent-light);
+}
+
+.chip,
+.option {
+  text-transform: capitalize;
+}
+
+.settingRow {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 1rem;  
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.settingRow button,
+.settingRow .fileBtn {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: start;
+}
+
+.settingRow p {
+    margin: 0;
+}
+
+select {
+    text-transform: capitalize;
+}
+
+.action {
+    background: var(--primary);
+    color: white;
+}
+
+.positive {
+    background: var(--positive);
+}
+
+.weatherRow{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.weatherRow button {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 1em;
+}

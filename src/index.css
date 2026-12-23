@@ -1,0 +1,40 @@
+:root {
+    --border: #CFCCD6;
+    --text: #122932;
+    --positive: #626a41;
+    --accent: #7272AB;
+    --primary: #932F6D;
+    --accent-light: color-mix(in srgb, var(--accent) 15%, white);
+    --accent-button: color-mix(in srgb, var(--accent) 10%, white);
+    --primary-border: color-mix(in srgb, var(--primary) 10%, white);
+    --dark: #0D0628;
+    --surface: white;
+}
+
+.field {
+    margin-bottom: 12px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+.fileBtn,
+select,
+input {
+    flex: none;
+    margin-right: 8px;
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--accent-button);
+    color: var(--text);
+    cursor: pointer;
+    font: inherit;
+}
+
+/* svg {
+    width: 24px;
+    height: 24px;
+} */

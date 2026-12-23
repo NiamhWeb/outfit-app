@@ -1,0 +1,11 @@
+.weatherBtn {
+    margin: 0.75rem 0px;
+    padding: 0.45rem;
+    width: 100%;
+}
+
+.actionBtn {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+}
